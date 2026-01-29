@@ -1,0 +1,4 @@
+Manifest-Version: 1.0
+Main-Class: conception.LibrarySystem.Main
+Class-Path: sqlite-jdbc-3.45.3.0.jar slf4j-api-1.7.36.jar
+
